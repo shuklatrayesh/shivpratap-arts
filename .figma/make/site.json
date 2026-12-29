@@ -1,0 +1,10 @@
+{
+  "description": "Transforms video content into a polished, user-friendly frontend with optimized themes, colors, and layouts for enhanced visual appeal and usability.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

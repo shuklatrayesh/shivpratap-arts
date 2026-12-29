@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&family=Lora:wght@400;600;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; max-width: 100vw; overflow-x: hidden; }
+body { margin: 0; font-family: 'Lato', sans-serif; background: linear-gradient(180deg, #FDF3DC 0%, #F5E9C8 100%); max-width: 100vw; overflow-x: hidden; min-height: 100vh; }
+#root { min-height: 100vh; max-width: 100vw; overflow-x: hidden; background: linear-gradient(180deg, #FDF3DC 0%, #F5E9C8 100%); }
+
+:root {
+  --spa-dark:          #150A01;
+  --spa-sidebar:       linear-gradient(180deg, #1A0D02 0%, #241406 100%);
+  --spa-sidebar-hover: rgba(240, 200, 50, 0.08);
+  --spa-gold:          #C09020;
+  --spa-gold-light:    #F0D040;
+  --spa-gold-dim:      rgba(218, 178, 82, 0.68);
+  --spa-content:       linear-gradient(180deg, #FDF3DC 0%, #F5E9C8 100%);
+  --spa-card:          #FFFCF4;
+  --spa-card-border:   rgba(192, 144, 32, 0.22);
+  --spa-card-shadow:   0 4px 22px rgba(110, 70, 8, 0.08), 0 1px 4px rgba(110, 70, 8, 0.05);
+  --spa-primary:       #CA8B18;
+  --spa-primary-hover: #DE9C1C;
+  --spa-primary-gradient: linear-gradient(135deg, #CA8B18 0%, #9E6A0C 100%);
+  --spa-primary-gradient-hover: linear-gradient(135deg, #DE9C1C 0%, #B87C12 100%);
+  --spa-danger:        #9B1C1C;
+  --spa-danger-hover:  #B82020;
+  --spa-success:       #2E7D32;
+  --spa-text:          #2C1A04;
+  --spa-text-muted:    #7A5C20;
+  --spa-border:        rgba(192, 144, 32, 0.2);
+  --spa-table-head:    linear-gradient(180deg, #F5E9B8 0%, #EEDB98 100%);
+  --sidebar-width:     240px;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-thumb { background: rgba(192, 144, 32, 0.35); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(192, 144, 32, 0.55); }
